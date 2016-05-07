@@ -1,8 +1,6 @@
-#summary Interfacing ADB Tablets
+# Interfacing ADB Tablets
 
-** this is preliminary information and is subject to change
-
-= What it takes =
+## What it takes
 
   * Teensy 2.0 board - (that's an ATMega32U4 16Mhz board: probably any other board with the same CPU should do like Adafruit's ATMega32U4 Breakout Board+).
   * USB cable (mini-usb to normal USB)
@@ -14,7 +12,7 @@
   * The Teensy Loader (for Teensy board) -- unnecessary on Windows
   * The appropriate driver for the USB board you are emulating (Wacom Intuos2 typically)
 
-= What to do =
+## What to do
 
   * Before soldering anything, check that the Teensy board alone works correctly by plugging it into a USB port. Note that the Teensy ships with a firwmare that blinks the LED as well). 
 
